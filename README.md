@@ -14,10 +14,10 @@
 
 I'm a Computer Science student at COMSATS University Islamabad who builds full-stack web apps and cares about making them secure.
 
-- 🔐 **Now:** building [VYRE](https://github.com/CypherShade/vyre-overview), my final-year project. It finds memory-safety bugs in C and C++ code and proves each one by running it in a sandbox.
-- 🧩 **Full-stack:** React, Next.js, Express and Prisma, with JWT auth, role-based access and Postgres.
-- ⚙️ **DevSecOps:** CI/CD pipelines that lint, scan and deploy, and Docker for repeatable setups.
-- 🌱 **Learning:** fuzzing, program analysis and graph neural networks for vulnerability detection.
+-  **Now:** building [VYRE](https://github.com/CypherShade/vyre-overview), my final-year project. It finds memory-safety bugs in C and C++ code and proves each one by running it in a sandbox.
+-  **Full-stack:** React, Next.js, Express and Prisma, with JWT auth, role-based access and Postgres.
+-  **DevSecOps:** CI/CD pipelines that lint, scan and deploy, and Docker for repeatable setups.
+-  **Learning:** fuzzing, program analysis and graph neural networks for vulnerability detection.
 
 ## Tech stack
 
