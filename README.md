@@ -71,6 +71,10 @@ A Unix shell written in Python, with pipelines, I/O redirection, background jobs
 ## Activity
 
 <p align="center">
+  <img width="100%" alt="3D view of my contribution calendar" src="./profile-3d-contrib/profile-night-view.svg" />
+</p>
+
+<p align="center">
   <img width="100%" alt="Contribution activity" src="https://www.gitskins.com/api/section/heatmap?username=CypherShade&theme=github-dark&style=aura" />
 </p>
 
